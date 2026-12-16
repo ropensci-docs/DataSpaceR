@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "6418104b94a86d88e9eb320ef81d977158cdb699",
+    "author": "Jason Taylor <42221209+jmtaylor-fhcrc@users.noreply.github.com>",
+    "time": "2026-12-16T00:31:35Z",
+    "files": 24,
+    "merge": true,
+    "message": "Merge pull request #55 from ropensci/dsr1.0.4\n\nRevision release for DataSpaceR v1.0.4, add missing codecov token"
+  },
+  "repo": "https://github.com/ropensci/DataSpaceR",
+  "pkg": "DataSpaceR",
+  "time": "2026-12-16T00:38:26Z"
+}
